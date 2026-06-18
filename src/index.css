@@ -1,0 +1,38 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap");
+@import "tailwindcss";
+
+:root {
+  --color-bg: #f5f4f2;
+  --color-border: rgba(26, 26, 24, 0.14);
+  --color-text-primary: #1a1a18;
+  --color-text-secondary: #6b6b66;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "IBM Plex Sans", sans-serif;
+}
+
+/*
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "IBM Plex Sans", sans-serif;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  background: #ccc;
+}
+
+.appViewport {
+  width: 100%;
+  max-width: 960px;
+}
+*/
