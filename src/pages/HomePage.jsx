@@ -1,20 +1,36 @@
 import { NavLink } from "react-router-dom";
 import Label from "../components/text/Label";
 import Button from "../components/Button";
+import home from "../data/home.js";
 
 const HomePage = () => {
   return (
-    <div className="flex flex-col gap-10">
-      <Label as="h2" text="UX, Test, Frontend" uppercase />
-      <h1 className="text-6xl font-light tracking-wide">Elias Bared</h1>
-      <p className="text-base text-(--color-text-secondary) font-light tracking-normal max-w-xl">
-        Jag arbetar med UX, test och frontendutveckling – med fokus på tydliga
-        lösningar, hög kvalitet och digitala produkter som är enkla att
-        underhålla över tid.
+    <div className="flex min-h-[75vh] flex-col justify-center gap-10">
+      <Label
+        as="h2"
+        text={home.eyebrow}
+        color="text-(--color-text-secondary)"
+        uppercase
+      />
+      <h1 className="text-6xl font-light tracking-wide">{home.title}</h1>
+      <p
+        className="
+        text-xl 
+        text-(--color-text-secondary) 
+        font-light 
+        tracking-normal 
+        max-w-xl
+        "
+      >
+        {home.intro}
       </p>
-      <nav>
+      <nav className="flex gap-10">
         <NavLink to="about">
           <Button text="Om mig" />
+        </NavLink>
+
+        <NavLink to="projects">
+          <Button text="Projekt" />
         </NavLink>
       </nav>
     </div>

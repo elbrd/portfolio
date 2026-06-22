@@ -1,7 +1,13 @@
-const Label = ({ as: Component = "span", text, uppercase }) => {
+const Label = ({ as: Component = "span", text, color, uppercase }) => {
   return (
     <Component
-      className={`text-sm text-(--color-text-secondary) font-normal tracking-wider ${uppercase ? "uppercase" : ""}`}
+      className={`
+        text-sm
+        font-normal
+        tracking-wider
+        ${color ? `${color}` : ""}
+        ${uppercase ? "uppercase" : ""}
+      `}
     >
       {text}
     </Component>
