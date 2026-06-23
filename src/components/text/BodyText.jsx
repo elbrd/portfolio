@@ -8,7 +8,7 @@ const BodyText = ({ text }) => {
         tracking-normal 
         leading-6
         max-w-2xl
-        "
+      "
     >
       {text}
     </p>

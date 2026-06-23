@@ -12,7 +12,9 @@ const HomePage = () => {
         color="text-(--color-text-secondary)"
         uppercase
       />
+
       <h1 className="text-6xl font-light tracking-wide">{home.title}</h1>
+
       <p
         className="
         text-xl 
@@ -24,13 +26,14 @@ const HomePage = () => {
       >
         {home.intro}
       </p>
+
       <nav className="flex gap-10">
         <NavLink to="about">
-          <Button text="Om mig" />
+          <Button text="Om mig" uppercase />
         </NavLink>
 
         <NavLink to="projects">
-          <Button text="Projekt" />
+          <Button text="Projekt" uppercase />
         </NavLink>
       </nav>
     </div>

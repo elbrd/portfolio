@@ -72,7 +72,7 @@ const about = {
         },
         {
           site: "Github",
-          url: "alex@hartmann.work",
+          url: "https://github.com/elbrd",
         },
       ],
     },
