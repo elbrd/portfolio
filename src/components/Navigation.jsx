@@ -48,7 +48,7 @@ const Navigation = () => {
               `
             }
           >
-            <Label text="Projekt" uppercase />
+            <Label text="Mina projekt" uppercase />
           </NavLink>
         </div>
       </nav>

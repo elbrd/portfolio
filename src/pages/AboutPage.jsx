@@ -9,7 +9,7 @@ import about from "../data/about";
 const AboutPage = () => {
   const paragraphs = about.sections[0].paragraphs;
   const experiences = about.sections[1].experiences;
-  const technologies = about.sections[2].technologies;
+  const skills = about.sections[2].skills;
   const links = about.sections[3].links;
 
   return (
@@ -63,13 +63,15 @@ const AboutPage = () => {
                 </span>
               </div>
 
-              <BodyText text={experience.description} />
+              {experience.description.map((desc, index) => (
+                <BodyText key={index} text={desc} />
+              ))}
             </article>
           ))}
         </div>
       </Section>
 
-      {/* TECH STACK */}
+      {/* KOMPETENSER */}
       <Section>
         <div className="flex-1">
           <Label
@@ -81,13 +83,13 @@ const AboutPage = () => {
         </div>
 
         <div className="flex flex-col gap-8 flex-2">
-          {technologies.map((tech) => (
-            <article key={tech.area} className="flex flex-col gap-2">
+          {skills.map((skill) => (
+            <article key={skill.area} className="flex flex-col gap-2">
               <h3 className="text-xs text-(--color-text-secondary) tracking-wider uppercase">
-                {tech.area}
+                {skill.area}
               </h3>
 
-              <BodyText text={tech.description} />
+              <BodyText text={skill.description} />
             </article>
           ))}
         </div>
@@ -117,7 +119,7 @@ const AboutPage = () => {
                   {link.site}
                 </h3>
                 <a href={link.url} target="_blank" rel="noopener noreferrer">
-                  <Button text={link.url} />
+                  <Button text={link.site} />
                 </a>
               </li>
             ))}

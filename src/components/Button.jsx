@@ -1,4 +1,4 @@
-const Button = ({ text, uppercase }) => {
+const Button = ({ text, uppercase, position }) => {
   return (
     <button
       className={`
@@ -6,8 +6,9 @@ const Button = ({ text, uppercase }) => {
         font-normal 
         tracking-wider 
         ${uppercase ? "uppercase" : ""}
+        ${position ? position : ""}
         border-b border-(--color-border) 
-        cursor-pointer hover:border-(--color-text-primary)        
+        cursor-pointer hover:border-(--color-text-primary)     
       `}
     >
       {text}

@@ -13,7 +13,7 @@ const HomePage = () => {
         uppercase
       />
 
-      <h1 className="text-6xl font-light tracking-wide">{home.title}</h1>
+      <h1 className="text-5xl font-light tracking-wide">{home.title}</h1>
 
       <p
         className="
@@ -33,7 +33,7 @@ const HomePage = () => {
         </NavLink>
 
         <NavLink to="projects">
-          <Button text="Projekt" uppercase />
+          <Button text="Mina projekt" uppercase />
         </NavLink>
       </nav>
     </div>

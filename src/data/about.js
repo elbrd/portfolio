@@ -5,10 +5,15 @@ const about = {
     {
       title: "Bakgrund",
       paragraphs: [
-        `I am a digital product professional with over eight years of experience across UX research and design, 
-        software quality assurance and frontend development.`,
+        `Genom mitt arbete som testare och UX-designer har jag skaffat mig en bred förståelse för både systemutvecklingsprocesser och användarcentrerad design. 
+        Jag har erfarenhet av att skapa designunderlag, bygga designsystem, kvalitetssäkra tekniska lösningar och samarbeta nära utvecklare genom hela utvecklingsprocessen. 
+        Merparten av denna erfarenhet kommer från arbete i ett omfattande utvecklingsprojekt inom offentlig sektor, 
+        där höga krav på kvalitet, tillgänglighet och långsiktighet varit en naturlig del av arbetet. `,
 
-        `My work sits at the intersection of these disciplines — I am most effective when helping teams build things that hold up under scrutiny.`,
+        `För att komplettera denna bakgrund har jag vidareutbildat mig inom frontendutveckling. 
+        Det har gett mig möjlighet att omsätta kunskaper inom UX och kvalitetssäkring i praktisk implementation 
+        samt fördjupa min förståelse för hur digitala lösningar planeras, byggs och förvaltas. 
+        I dag arbetar jag i skärningspunkten mellan användarupplevelse, mjukvarukvalitet och frontendutveckling. `,
       ],
     },
 
@@ -17,58 +22,72 @@ const about = {
 
       experiences: [
         {
-          role: "UX Designer & QA Lead",
-          company: "Foundry Digital",
+          role: "UX Designer",
+          company: "CGI",
           period: "2022–2025",
-          description: `
-            Dual role covering user research and interface design alongside end-to-end test strategy.
-            Dual role covering user research and interface design alongside end-to-end test strategy.
-            `,
+          description: [
+            `Arbetade som UX Designer i ett stort IT-projekt med agil produktutveckling. 
+            Fokus låg på att förbättra användarupplevelsen och skapa en mer enhetlig design genom att ta fram designunderlag för specifika användningsscenarier 
+            samt bidra till utvecklingen och implementeringen av ett omfattande designsystem. `,
+
+            `Utvecklingen av designsystemet skedde inom en större UX-gruppering och i nära samverkan med utvecklare och andra intressenter. 
+            Jag ansvarade främst för att producera, organisera och vidareutveckla dokumentationen för att säkerställa tydlighet, 
+            enhetlighet och effektiv implementering i utvecklingsarbetet.`,
+          ],
         },
 
         {
-          role: "Frontend Developer",
-          company: "Acme Studio",
-          period: "2020–2022",
-          description:
-            "Built reusable component libraries and implemented design systems.",
+          role: "Testare",
+          company: "CGI",
+          period: "2024–2025",
+          description: [
+            `Arbetade som testare i ett stort IT-projekt med fokus på systematisk kvalitetssäkring. 
+            Ansvarsområdena omfattade systemtester, testdesign och framtagning av detaljerade testfall för att säkerställa funktionalitet, kvalitet och efterlevnad av krav. `,
+
+            `Arbetet innebar att planera och genomföra tester, analysera resultat samt identifiera och rapportera avvikelser. 
+            Rollen krävde nära samarbete med utvecklare och andra intressenter för att säkerställa stabila och välfungerande lösningar. 
+            Stor vikt lades även vid testtäckning, teststandarder och kontinuerlig förbättring av testprocesser.`,
+          ],
         },
       ],
     },
 
     {
-      title: "Tekniker",
+      title: "Kompetenser",
 
-      technologies: [
-        {
-          area: "Frontend",
-          description: "React, TypeScript, Tailwind CSS, Next.js, Vite",
-        },
-        {
-          area: "Testing",
-          description: "Playwright, Vitest, Testing Library, Cypress, Postman",
-        },
+      skills: [
         {
           area: "Design",
-          description:
-            "Figma, Storybook, Design tokens, Accessibility auditing",
+          description: "Figma, Axure RP, designsystem, tillgänglighet (WCAG)",
+        },
+        {
+          area: "Test",
+          description: "Systemtestning, testdesign, kvalitetssäkring ",
+        },
+        {
+          area: "Frontend",
+          description: "React, TypeScript, Next.js, Tailwind CSS, Node.js",
+        },
+        {
+          area: "Verktyg & arbetssätt",
+          description: "Azure DevOps, Jira, Git, agil projektmetodik",
         },
       ],
     },
 
     {
       title: "Kontakta mig",
-      description: `Available for product design and frontend consulting engagements. 
-        I work best with teams that have a clear problem and need someone who can think across disciplines.`,
+      description:
+        "Har du frågor eller vill komma i kontakt med mig? Du når mig via någon av kanalerna nedan.",
 
       links: [
         {
           site: "Email",
-          url: "alex@hartmann.work",
+          url: "mailto:elias.bared@gmail.com",
         },
         {
           site: "LinkedIn",
-          url: "alex@hartmann.work",
+          url: "https://www.linkedin.com/in/elias-bared-0a393b21a/",
         },
         {
           site: "Github",

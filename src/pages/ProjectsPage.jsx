@@ -1,4 +1,3 @@
-import { useEffect } from "react";
 import projectsData from "../data/projects.js";
 import Button from "../components/Button.jsx";
 import { NavLink } from "react-router-dom";
@@ -9,22 +8,22 @@ import ItemTitle from "../components/text/ItemTitle.jsx";
 import BodyText from "../components/text/BodyText.jsx";
 
 const ProjectsPage = () => {
-  const projects = projectsData.projects;
+  const { pageTitle, projects } = projectsData;
 
   return (
     <div className="flex flex-col gap-10 py-20">
-      <PageTitle text={projectsData.pageTitle} />
+      <PageTitle text={pageTitle} />
 
       {projects.map((project) => (
         <Section key={project.title}>
           <div className="flex flex-col gap-2 flex-1">
             <Label
-              text={project.year}
+              text={project.overview.items[0].value}
               color="text-(--color-text-secondary)"
               uppercase
             />
             <Label
-              text={project.area}
+              text={project.overview.items[1].value}
               color="text-(--color-text-secondary)"
               uppercase
             />
@@ -37,7 +36,7 @@ const ProjectsPage = () => {
               <BodyText text={project.summary} />
 
               <NavLink>
-                <Button text="View Project" uppercase />
+                <Button text="Visa projekt" uppercase />
               </NavLink>
             </article>
           </div>
