@@ -1,7 +1,7 @@
 import Button from "../components/Button";
 import Section from "../components/Section";
 import BodyText from "../components/text/BodyText";
-import ItemTitle from "../components/text/ItemTitle";
+import ContentTitle from "../components/text/ContentTitle";
 import Label from "../components/text/Label";
 import PageTitle from "../components/text/PageTitle";
 import about from "../data/about";
@@ -52,7 +52,7 @@ const AboutPage = () => {
               className="flex flex-col gap-2"
             >
               <div className="flex flex-col md:flex-row gap-2 items-baseline">
-                <ItemTitle text={experience.role} />
+                <ContentTitle text={experience.role} />
 
                 <span className="text-base text-(--color-text-secondary) font-light">
                   - {experience.company}
@@ -64,7 +64,11 @@ const AboutPage = () => {
               </div>
 
               {experience.description.map((desc, index) => (
-                <BodyText key={index} text={desc} />
+                <BodyText
+                  key={index}
+                  text={desc}
+                  color="text-(--color-text-secondary)"
+                />
               ))}
             </article>
           ))}

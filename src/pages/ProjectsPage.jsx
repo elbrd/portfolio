@@ -4,8 +4,8 @@ import { NavLink } from "react-router-dom";
 import PageTitle from "../components/text/PageTitle.jsx";
 import Section from "../components/Section.jsx";
 import Label from "../components/text/Label.jsx";
-import ItemTitle from "../components/text/ItemTitle.jsx";
 import BodyText from "../components/text/BodyText.jsx";
+import ContentTitle from "../components/text/ContentTitle.jsx";
 
 const ProjectsPage = () => {
   const { pageTitle, projects } = projectsData;
@@ -30,10 +30,13 @@ const ProjectsPage = () => {
           </div>
 
           <div className="flex flex-col gap-8 flex-2">
-            <article className="flex flex-col gap-4">
-              <ItemTitle text={project.title} />
+            <article className="flex flex-col gap-6">
+              <ContentTitle text={project.title} />
 
-              <BodyText text={project.summary} />
+              <BodyText
+                text={project.summary}
+                color="text-(--color-text-secondary)"
+              />
 
               <NavLink>
                 <Button text="Visa projekt" uppercase />

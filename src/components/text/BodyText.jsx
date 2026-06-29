@@ -1,14 +1,15 @@
-const BodyText = ({ text }) => {
+// Brödtext
+const BodyText = ({ text, color }) => {
   return (
     <p
-      className="
+      className={`
         text-base
-        text-(--color-text-secondary) 
         font-light 
         tracking-normal 
         leading-6
         max-w-2xl
-      "
+        ${color ? `${color}` : ""} 
+      `}
     >
       {text}
     </p>

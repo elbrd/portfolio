@@ -1,3 +1,4 @@
+// Övergripande sektioner
 const Label = ({ as: Component = "span", text, color, uppercase }) => {
   return (
     <Component

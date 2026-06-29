@@ -44,31 +44,33 @@ const projects = {
 
               "Arbetet skedde i nära samarbete med UX-team, design lead och utvecklare för att säkerställa att lösningarna fungerade både ur ett användar- och implementeringsperspektiv.",
             ],
-          },
 
-          {
-            title: "Primära ansvarsområden",
+            subsections: [
+              {
+                title: "Primära ansvarsområden",
 
-            responsibilities: [
-              {
-                title: "Gemensamma användarflöden",
-                description:
-                  "Inventerade, analyserade och dokumenterade gemensamma interaktionsmönster för att skapa en mer konsekvent användarupplevelse mellan produkter.",
-              },
-              {
-                title: "Informationsarkitektur",
-                description:
-                  "Bidrog till att strukturera om navigation och innehåll för att göra designsystemet mer lättnavigerat, begripligt och enkelt att förvalta.",
-              },
-              {
-                title: "Komponenter och dokumentation",
-                description:
-                  "Designade komponenter samt producerade och vidareutvecklade dokumentation, riktlinjer och designspecifikationer för komponenter.",
-              },
-              {
-                title: "Designspecifikationer",
-                description:
-                  "Dokumenterade komponenternas visuella egenskaper genom designspecifikationer baserade på design tokens och bidrog till den fortsatta utvecklingen av token-strukturen.",
+                responsibilities: [
+                  {
+                    title: "Gemensamma användarflöden",
+                    description:
+                      "Inventerade, analyserade och dokumenterade gemensamma interaktionsmönster för att skapa en mer konsekvent användarupplevelse mellan produkter.",
+                  },
+                  {
+                    title: "Informationsarkitektur",
+                    description:
+                      "Bidrog till att strukturera om navigation och innehåll för att göra designsystemet mer lättnavigerat, begripligt och enkelt att förvalta.",
+                  },
+                  {
+                    title: "Komponenter och dokumentation",
+                    description:
+                      "Designade komponenter samt producerade och vidareutvecklade dokumentation, riktlinjer och designspecifikationer för komponenter.",
+                  },
+                  {
+                    title: "Designspecifikationer",
+                    description:
+                      "Dokumenterade komponenternas visuella egenskaper genom designspecifikationer baserade på design tokens och bidrog till den fortsatta utvecklingen av token-strukturen.",
+                  },
+                ],
               },
             ],
           },
@@ -76,10 +78,23 @@ const projects = {
           {
             title: "Mål och målgrupp",
 
-            goal: "Målet var att skapa ett lättnavigerat designsystem som fungerar som ett praktiskt arbetsverktyg för flera produktteam. Systemet skulle ge en gemensam grund för enhetlig och återanvändbar design samt erbjuda tydlig dokumentation som är enkel att använda och förvalta.",
+            subsections: [
+              {
+                title: "Mål",
 
-            audience:
-              "UX-designers som arbetar med framtagning och vidareutveckling av användargränssnitt. Frontend-utvecklare som använder designsystemet vid implementation.",
+                paragraphs: [
+                  "Målet var att skapa ett lättnavigerat designsystem som fungerar som ett praktiskt arbetsverktyg för flera produktteam. Systemet skulle ge en gemensam grund för enhetlig och återanvändbar design samt erbjuda tydlig dokumentation som är enkel att använda och förvalta.",
+                ],
+              },
+
+              {
+                title: "Målgrupp",
+
+                paragraphs: [
+                  "UX-designers som arbetar med framtagning och vidareutveckling av användargränssnitt samt frontend-utvecklare som använder designsystemet vid implementation.",
+                ],
+              },
+            ],
           },
         ],
       },
@@ -87,8 +102,9 @@ const projects = {
       process: {
         title: "Arbetssätt",
 
-        intro:
+        paragraphs: [
           "Arbetet bedrevs iterativt där informationsarkitektur, komponenter och dokumentation utvecklades parallellt i takt med att designsystemet växte och nya behov identifierades.",
+        ],
 
         sections: [
           {
@@ -149,7 +165,7 @@ const projects = {
         ],
       },
 
-      results: {
+      result: {
         title: "Resultat",
 
         paragraphs: [

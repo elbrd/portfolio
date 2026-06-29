@@ -2,15 +2,21 @@ import { NavLink } from "react-router-dom";
 import Button from "../components/Button.jsx";
 import Section from "../components/Section.jsx";
 import BodyText from "../components/text/BodyText.jsx";
-import ItemTitle from "../components/text/ItemTitle.jsx";
 import Label from "../components/text/Label.jsx";
 import PageTitle from "../components/text/PageTitle.jsx";
 import projectsData from "../data/projects.js";
+import SubLabel from "../components/text/SubLabel.jsx";
+import ContentTitle from "../components/text/ContentTitle.jsx";
+import SubTitle from "../components/text/SubTitle.jsx";
 
 const ProjectDetailsPage = () => {
   const project = projectsData.projects[0];
   const overview = project.overview;
   const projectdesc = project.projectdesc;
+  const process = project.process;
+  const skills = project.skills;
+  const result = project.result;
+  const reflection = project.reflection;
 
   return (
     <div className="flex flex-col gap-10 py-20">
@@ -41,10 +47,10 @@ const ProjectDetailsPage = () => {
                 border-t border-(--color-border)
               "
             >
-              <h3 className="flex-1 text-xs text-(--color-text-secondary) tracking-wider uppercase">
-                {item.label}
-              </h3>
-              <span className="flex-3 text-xs text-(--color-text-primary) tracking-normal">
+              <div className="flex-1">
+                <SubLabel text={item.label} />
+              </div>
+              <span className="flex-3 text-xs text-(--color-text-primary)">
                 {item.value}
               </span>
             </article>
@@ -64,36 +70,161 @@ const ProjectDetailsPage = () => {
         </div>
 
         <div className="flex flex-col flex-2 gap-8">
-          {/* UNDERRUBRIKER */}
+          {/* Sections */}
           {projectdesc.sections.map((section) => (
-            <article key={section.title} className="flex flex-col gap-2">
-              <h3 className="text-xs text-(--color-text-secondary) tracking-wider uppercase">
-                {section.title}
-              </h3>
+            <article key={section.title} className="flex flex-col gap-4">
+              {/* Section Title */}
+              <SubLabel text={section.title} />
 
-              {section.paragraphs?.map((paragraph) => (
-                <BodyText key={paragraph} text={paragraph} />
-              ))}
-
-              {section.responsibilities?.map((item) => (
-                <div key={item.title}>
-                  <span
-                    className="        
-                    text-base
-                    text-(--color-text-secondary) 
-                    font-normal
-                    tracking-normal 
-                    leading-6
-                  "
-                  >
-                    {item.title}
-                  </span>
-                  <BodyText text={item.description} />
+              {/* Section Body */}
+              {section.paragraphs && (
+                <div className="mb-4 flex flex-col gap-2">
+                  {section.paragraphs.map((paragraph) => (
+                    <BodyText key={paragraph} text={paragraph} />
+                  ))}
                 </div>
-              ))}
+              )}
+
+              {/* Subsections */}
+              {section.subsections && (
+                <div className="flex flex-col gap-4">
+                  {section.subsections.map((subsection) => (
+                    <div key={subsection.title} className="flex flex-col gap-2">
+                      <SubTitle text={subsection.title} />
+
+                      {/* Regular Subsection */}
+                      {subsection.paragraphs && (
+                        <div className="flex flex-col gap-2">
+                          {subsection.paragraphs.map((paragraph) => (
+                            <BodyText
+                              key={paragraph}
+                              text={paragraph}
+                              color="text-(--color-text-secondary)"
+                            />
+                          ))}
+                        </div>
+                      )}
+
+                      {/* Responsibilities */}
+                      {subsection.responsibilities && (
+                        <div className="flex flex-col gap-4">
+                          {subsection.responsibilities.map((item) => (
+                            <div key={item.title} className="flex flex-col">
+                              <ContentTitle text={item.title} />
+
+                              <BodyText
+                                text={item.description}
+                                color="text-(--color-text-secondary)"
+                              />
+                            </div>
+                          ))}
+                        </div>
+                      )}
+                    </div>
+                  ))}
+                </div>
+              )}
             </article>
           ))}
         </div>
+      </Section>
+
+      {/* ARBETSSÄTT */}
+      <Section>
+        <div className="flex flex-col flex-1">
+          <Label
+            as="h2"
+            text={process.title}
+            color="text-(--color-text-secondary)"
+            uppercase
+          />
+        </div>
+
+        <article className="flex flex-col flex-2 gap-4">
+          {/* Intro */}
+          {process.paragraphs && (
+            <div className="flex flex-col gap-2">
+              {process.paragraphs.map((paragraph) => (
+                <BodyText key={paragraph} text={paragraph} />
+              ))}
+            </div>
+          )}
+
+          {/* Sections */}
+          {process.sections && (
+            <div className="flex flex-col gap-4">
+              {process.sections.map((section) => (
+                <div key={section.title} className="flex flex-col">
+                  {/* Section Title */}
+                  <ContentTitle text={section.title} />
+
+                  {/* Section Description */}
+                  <div className="flex flex-col gap-2">
+                    {section.items.map((item) => (
+                      <BodyText
+                        key={item}
+                        text={item}
+                        color="text-(--color-text-secondary)"
+                      />
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </div>
+          )}
+        </article>
+      </Section>
+
+      {/* KOMPETENSER */}
+      <Section>
+        <div className="flex flex-col flex-1">
+          <Label
+            as="h2"
+            text={skills.title}
+            color="text-(--color-text-secondary)"
+            uppercase
+          />
+        </div>
+
+        <article className="flex-2">
+          <BodyText text={skills.items.join(" • ")} />
+        </article>
+      </Section>
+
+      {/* RESULTAT */}
+      <Section>
+        <div className="flex flex-col flex-1">
+          <Label
+            as="h2"
+            text={result.title}
+            color="text-(--color-text-secondary)"
+            uppercase
+          />
+        </div>
+
+        <article className="flex flex-col flex-2 gap-2">
+          {result.paragraphs.map((paragraph) => (
+            <BodyText key={paragraph} text={paragraph} />
+          ))}
+        </article>
+      </Section>
+
+      {/* REFLEKTION */}
+      <Section>
+        <div className="flex flex-col flex-1">
+          <Label
+            as="h2"
+            text={reflection.title}
+            color="text-(--color-text-secondary)"
+            uppercase
+          />
+        </div>
+
+        <article className="flex flex-col flex-2 gap-2">
+          {reflection.paragraphs.map((paragraph) => (
+            <BodyText key={paragraph} text={paragraph} />
+          ))}
+        </article>
       </Section>
     </div>
   );
