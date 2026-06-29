@@ -3,10 +3,11 @@ const SubTitle = ({ as: Component = "h4", text }) => {
   return (
     <Component
       className="
-        text-xs
-        font-medium
+        text-sm
+        font-light
         tracking-normal
-        text-(--color-text-primary)
+        text-(--color-text-secondary)
+        uppercase
       "
     >
       {text}

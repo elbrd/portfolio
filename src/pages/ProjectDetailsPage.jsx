@@ -69,7 +69,7 @@ const ProjectDetailsPage = () => {
           />
         </div>
 
-        <div className="flex flex-col flex-2 gap-8">
+        <div className="flex flex-col flex-2 gap-10">
           {/* Sections */}
           {projectdesc.sections.map((section) => (
             <article key={section.title} className="flex flex-col gap-4">
@@ -78,7 +78,7 @@ const ProjectDetailsPage = () => {
 
               {/* Section Body */}
               {section.paragraphs && (
-                <div className="mb-4 flex flex-col gap-2">
+                <div className="flex flex-col gap-2">
                   {section.paragraphs.map((paragraph) => (
                     <BodyText key={paragraph} text={paragraph} />
                   ))}

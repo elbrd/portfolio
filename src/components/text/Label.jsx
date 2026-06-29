@@ -3,7 +3,7 @@ const Label = ({ as: Component = "span", text, color, uppercase }) => {
   return (
     <Component
       className={`
-        text-sm
+        text-base
         font-normal
         tracking-wider
         ${color ? `${color}` : ""}
