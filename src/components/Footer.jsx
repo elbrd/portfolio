@@ -11,11 +11,13 @@ const Footer = () => {
         px-4 md:px-8 
         py-6 
         flex items-center justify-between
-        text-(--color-text-secondary)
       "
       >
-        <Label text="Elias Bared" />
-        <Label text={new Date().getFullYear()} />
+        <Label text="Elias Bared" color="text-(--color-text-tertiary)" />
+        <Label
+          text={new Date().getFullYear()}
+          color="text-(--color-text-tertiary)"
+        />
       </div>
     </footer>
   );

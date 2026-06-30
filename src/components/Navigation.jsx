@@ -27,7 +27,7 @@ const Navigation = () => {
               ${
                 isActive
                   ? "text-(--color-text-primary)"
-                  : "text-(--color-text-secondary)"
+                  : "text-(--color-text-tertiary)"
               }
               `
             }
@@ -43,7 +43,7 @@ const Navigation = () => {
               ${
                 isActive
                   ? "text-(--color-text-primary)"
-                  : "text-(--color-text-secondary)"
+                  : "text-(--color-text-tertiary)"
               }
               `
             }

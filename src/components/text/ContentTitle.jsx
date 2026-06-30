@@ -1,17 +1,17 @@
 // Titlar för enskilda innehållsposter
-const ContentTitle = ({ text }) => {
+const ContentTitle = ({ as: Component = "span", text, weight }) => {
   return (
-    <span
-      className="
+    <Component
+      className={`
         text-base 
         text-(--color-text-primary)
-        font-light
         tracking-normal 
         leading-6
-        "
+        ${weight ? weight : "font-light"}
+      `}
     >
       {text}
-    </span>
+    </Component>
   );
 };
 

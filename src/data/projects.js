@@ -1,8 +1,14 @@
+import image1 from "../assets/projects/designsystem/designsystem-1.png";
+import image2 from "../assets/projects/designsystem/designsystem-2.png";
+import image3 from "../assets/projects/designsystem/designsystem-3.png";
+
 const projects = {
   pageTitle: "Mina projekt",
 
   projects: [
     {
+      slug: "meridian-design-system",
+
       title: "Omfattande designsystem",
 
       overview: {
@@ -190,19 +196,19 @@ const projects = {
 
         items: [
           {
-            image: "designsystem-home.webp",
+            image: image1,
             title: "Startsida",
             caption:
               "Startsidan för designsystemet med den nya informationsstrukturen och uppdelningen mellan riktlinjer, komponenter och dokumentation.",
           },
           {
-            image: "designsystem-ia.webp",
+            image: image2,
             title: "Informationsarkitektur",
             caption:
               "Tidigt koncept för omstruktureringen av designsystemets informationsarkitektur och innehåll.",
           },
           {
-            image: "component-template.webp",
+            image: image3,
             title: "Komponentsida",
             caption:
               "Mall för dokumentation av komponenter med översikt, riktlinjer, specifikationer samt interaktioner och användarflöden.",

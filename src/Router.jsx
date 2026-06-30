@@ -23,7 +23,7 @@ const router = createBrowserRouter([
         element: <ProjectsPage />,
       },
       {
-        path: "project",
+        path: "projects/:slug",
         element: <ProjectDetailsPage />,
       },
     ],

@@ -1,22 +1,33 @@
-import { NavLink } from "react-router-dom";
+import projectsData from "../data/projects.js";
+import { Navigate, NavLink, useParams } from "react-router-dom";
+
 import Button from "../components/Button.jsx";
 import Section from "../components/Section.jsx";
 import BodyText from "../components/text/BodyText.jsx";
 import Label from "../components/text/Label.jsx";
 import PageTitle from "../components/text/PageTitle.jsx";
-import projectsData from "../data/projects.js";
 import SubLabel from "../components/text/SubLabel.jsx";
 import ContentTitle from "../components/text/ContentTitle.jsx";
 import SubTitle from "../components/text/SubTitle.jsx";
+import Gallery from "../components/Gallery.jsx";
 
 const ProjectDetailsPage = () => {
-  const project = projectsData.projects[0];
+  const { slug } = useParams();
+  const { projects } = projectsData;
+
+  const project = projects.find((project) => project.slug === slug);
+
+  if (!project) {
+    return <Navigate to="/projects" replace />;
+  }
+
   const overview = project.overview;
   const projectdesc = project.projectdesc;
   const process = project.process;
   const skills = project.skills;
   const result = project.result;
   const reflection = project.reflection;
+  const gallery = project.gallery;
 
   return (
     <div className="flex flex-col gap-10 py-20">
@@ -32,7 +43,7 @@ const ProjectDetailsPage = () => {
           <Label
             as="h2"
             text={overview.title}
-            color="text-(--color-text-secondary)"
+            color="text-(--color-text-tertiary)"
             uppercase
           />
         </div>
@@ -45,13 +56,14 @@ const ProjectDetailsPage = () => {
                 flex flex-row gap-4
                 py-4
                 border-t border-(--color-border)
+                items-baseline
               "
             >
               <div className="flex-1">
                 <SubLabel text={item.label} />
               </div>
-              <span className="flex-3 text-xs text-(--color-text-primary)">
-                {item.value}
+              <span className="flex-3">
+                <ContentTitle text={item.value} />
               </span>
             </article>
           ))}
@@ -64,7 +76,7 @@ const ProjectDetailsPage = () => {
           <Label
             as="h2"
             text={projectdesc.title}
-            color="text-(--color-text-secondary)"
+            color="text-(--color-text-tertiary)"
             uppercase
           />
         </div>
@@ -80,7 +92,11 @@ const ProjectDetailsPage = () => {
               {section.paragraphs && (
                 <div className="flex flex-col gap-2">
                   {section.paragraphs.map((paragraph) => (
-                    <BodyText key={paragraph} text={paragraph} />
+                    <BodyText
+                      key={paragraph}
+                      text={paragraph}
+                      color="text-(--color-text-secondary)"
+                    />
                   ))}
                 </div>
               )}
@@ -114,7 +130,7 @@ const ProjectDetailsPage = () => {
 
                               <BodyText
                                 text={item.description}
-                                color="text-(--color-text-secondary)"
+                                color="text-(--color-text-tertiary)"
                               />
                             </div>
                           ))}
@@ -135,7 +151,7 @@ const ProjectDetailsPage = () => {
           <Label
             as="h2"
             text={process.title}
-            color="text-(--color-text-secondary)"
+            color="text-(--color-text-tertiary)"
             uppercase
           />
         </div>
@@ -145,7 +161,11 @@ const ProjectDetailsPage = () => {
           {process.paragraphs && (
             <div className="flex flex-col gap-2">
               {process.paragraphs.map((paragraph) => (
-                <BodyText key={paragraph} text={paragraph} />
+                <BodyText
+                  key={paragraph}
+                  text={paragraph}
+                  color="text-(--color-text-secondary)"
+                />
               ))}
             </div>
           )}
@@ -164,7 +184,7 @@ const ProjectDetailsPage = () => {
                       <BodyText
                         key={item}
                         text={item}
-                        color="text-(--color-text-secondary)"
+                        color="text-(--color-text-tertiary)"
                       />
                     ))}
                   </div>
@@ -181,13 +201,16 @@ const ProjectDetailsPage = () => {
           <Label
             as="h2"
             text={skills.title}
-            color="text-(--color-text-secondary)"
+            color="text-(--color-text-tertiary)"
             uppercase
           />
         </div>
 
         <article className="flex-2">
-          <BodyText text={skills.items.join(" • ")} />
+          <BodyText
+            text={skills.items.join(" • ")}
+            color="text-(--color-text-secondary)"
+          />
         </article>
       </Section>
 
@@ -197,14 +220,18 @@ const ProjectDetailsPage = () => {
           <Label
             as="h2"
             text={result.title}
-            color="text-(--color-text-secondary)"
+            color="text-(--color-text-tertiary)"
             uppercase
           />
         </div>
 
         <article className="flex flex-col flex-2 gap-2">
           {result.paragraphs.map((paragraph) => (
-            <BodyText key={paragraph} text={paragraph} />
+            <BodyText
+              key={paragraph}
+              text={paragraph}
+              color="text-(--color-text-secondary)"
+            />
           ))}
         </article>
       </Section>
@@ -215,15 +242,35 @@ const ProjectDetailsPage = () => {
           <Label
             as="h2"
             text={reflection.title}
-            color="text-(--color-text-secondary)"
+            color="text-(--color-text-tertiary)"
             uppercase
           />
         </div>
 
         <article className="flex flex-col flex-2 gap-2">
           {reflection.paragraphs.map((paragraph) => (
-            <BodyText key={paragraph} text={paragraph} />
+            <BodyText
+              key={paragraph}
+              text={paragraph}
+              color="text-(--color-text-secondary)"
+            />
           ))}
+        </article>
+      </Section>
+
+      {/* GALLERI */}
+      <Section>
+        <div className="flex flex-1">
+          <Label
+            as="h2"
+            text={gallery.title}
+            color="text-(--color-text-tertiary)"
+            uppercase
+          />
+        </div>
+
+        <article className="flex-2">
+          <Gallery items={gallery.items} />
         </article>
       </Section>
     </div>

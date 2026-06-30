@@ -6,6 +6,7 @@ import Section from "../components/Section.jsx";
 import Label from "../components/text/Label.jsx";
 import BodyText from "../components/text/BodyText.jsx";
 import ContentTitle from "../components/text/ContentTitle.jsx";
+import SubLabel from "../components/text/SubLabel.jsx";
 
 const ProjectsPage = () => {
   const { pageTitle, projects } = projectsData;
@@ -19,26 +20,26 @@ const ProjectsPage = () => {
           <div className="flex flex-col gap-2 flex-1">
             <Label
               text={project.overview.items[0].value}
-              color="text-(--color-text-secondary)"
+              color="text-(--color-text-tertiary)"
               uppercase
             />
             <Label
               text={project.overview.items[1].value}
-              color="text-(--color-text-secondary)"
+              color="text-(--color-text-tertiary)"
               uppercase
             />
           </div>
 
           <div className="flex flex-col gap-8 flex-2">
-            <article className="flex flex-col gap-6">
-              <ContentTitle text={project.title} />
+            <article className="flex flex-col gap-4">
+              <ContentTitle text={project.title} weight="font-medium" as="h2" />
 
               <BodyText
                 text={project.summary}
                 color="text-(--color-text-secondary)"
               />
 
-              <NavLink>
+              <NavLink to={`/projects/${project.slug}`}>
                 <Button text="Visa projekt" uppercase />
               </NavLink>
             </article>

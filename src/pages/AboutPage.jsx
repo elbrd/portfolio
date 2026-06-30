@@ -4,6 +4,7 @@ import BodyText from "../components/text/BodyText";
 import ContentTitle from "../components/text/ContentTitle";
 import Label from "../components/text/Label";
 import PageTitle from "../components/text/PageTitle";
+import SubLabel from "../components/text/SubLabel";
 import about from "../data/about";
 
 const AboutPage = () => {
@@ -22,7 +23,7 @@ const AboutPage = () => {
           <Label
             as="h2"
             text={about.sections[0].title}
-            color="text-(--color-text-secondary)"
+            color="text-(--color-text-tertiary)"
             uppercase
           />
         </div>
@@ -40,7 +41,7 @@ const AboutPage = () => {
           <Label
             as="h2"
             text={about.sections[1].title}
-            color="text-(--color-text-secondary)"
+            color="text-(--color-text-tertiary)"
             uppercase
           />
         </div>
@@ -58,7 +59,7 @@ const AboutPage = () => {
                   - {experience.company}
                 </span>
 
-                <span className="text-xs text-(--color-text-secondary) ml-0 md:ml-auto">
+                <span className="text-xs text-(--color-text-tertiary) ml-0 md:ml-auto">
                   {experience.period}
                 </span>
               </div>
@@ -67,7 +68,7 @@ const AboutPage = () => {
                 <BodyText
                   key={index}
                   text={desc}
-                  color="text-(--color-text-secondary)"
+                  color="text-(--color-text-tertiary)"
                 />
               ))}
             </article>
@@ -81,7 +82,7 @@ const AboutPage = () => {
           <Label
             as="h2"
             text={about.sections[2].title}
-            color="text-(--color-text-secondary)"
+            color="text-(--color-text-tertiary)"
             uppercase
           />
         </div>
@@ -89,11 +90,12 @@ const AboutPage = () => {
         <div className="flex flex-col gap-8 flex-2">
           {skills.map((skill) => (
             <article key={skill.area} className="flex flex-col gap-2">
-              <h3 className="text-xs text-(--color-text-secondary) tracking-wider uppercase">
-                {skill.area}
-              </h3>
+              <SubLabel text={skill.area} />
 
-              <BodyText text={skill.description} />
+              <BodyText
+                text={skill.description}
+                color="text-(--color-text-secondary)"
+              />
             </article>
           ))}
         </div>
@@ -105,13 +107,16 @@ const AboutPage = () => {
           <Label
             as="h2"
             text={about.sections[3].title}
-            color="text-(--color-text-secondary)"
+            color="text-(--color-text-tertiary)"
             uppercase
           />
         </div>
 
         <div className="flex flex-col gap-8 flex-2">
-          <BodyText text={about.sections[3].description} />
+          <BodyText
+            text={about.sections[3].description}
+            color="text-(--color-text-secondary)"
+          />
 
           <ul className="flex flex-col gap-2">
             {links.map((link) => (

@@ -1,4 +1,4 @@
-const Button = ({ text, uppercase, position }) => {
+const Button = ({ text, uppercase, position, onClick }) => {
   return (
     <button
       className={`
@@ -10,6 +10,7 @@ const Button = ({ text, uppercase, position }) => {
         border-b border-(--color-border) 
         cursor-pointer hover:border-(--color-text-primary)     
       `}
+      onClick={onClick}
     >
       {text}
     </button>
