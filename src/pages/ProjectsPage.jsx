@@ -34,10 +34,15 @@ const ProjectsPage = () => {
             <article className="flex flex-col gap-4">
               <ContentTitle text={project.title} weight="font-medium" as="h2" />
 
-              <BodyText
-                text={project.summary}
-                color="text-(--color-text-secondary)"
-              />
+              <div className="flex flex-col gap-2">
+                {project.summary.map((paragraph) => (
+                  <BodyText
+                    key={paragraph}
+                    text={paragraph}
+                    color="text-(--color-text-secondary)"
+                  />
+                ))}
+              </div>
 
               <NavLink to={`/projects/${project.slug}`}>
                 <Button text="Visa projekt" uppercase />
