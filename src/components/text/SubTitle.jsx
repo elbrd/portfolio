@@ -5,8 +5,8 @@ const SubTitle = ({ as: Component = "h4", text }) => {
       className="
         text-sm
         font-light
-        tracking-normal
-        text-(--color-text-secondary)
+        tracking-wider
+        text-(--color-text-primary)
         uppercase
       "
     >

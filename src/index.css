@@ -16,24 +16,3 @@ html {
 body {
   font-family: "IBM Plex Sans", sans-serif;
 }
-
-/*
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-  font-family: "IBM Plex Sans", sans-serif;
-}
-
-.app {
-  min-height: 100vh;
-  display: flex;
-  justify-content: center;
-  background: #ccc;
-}
-
-.appViewport {
-  width: 100%;
-  max-width: 960px;
-}
-*/

@@ -1,6 +1,8 @@
+import { motion } from "motion/react";
+
 const Button = ({ text, uppercase, position, onClick }) => {
   return (
-    <button
+    <motion.button
       className={`
         text-sm 
         font-normal 
@@ -11,9 +13,11 @@ const Button = ({ text, uppercase, position, onClick }) => {
         cursor-pointer hover:border-(--color-text-primary)     
       `}
       onClick={onClick}
+      whileTap={{ scale: 0.98 }}
+      transition={{ duration: 0.15 }}
     >
       {text}
-    </button>
+    </motion.button>
   );
 };
 

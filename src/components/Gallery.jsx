@@ -1,7 +1,9 @@
 import { useEffect, useState } from "react";
+import { motion, AnimatePresence } from "motion/react";
 import Button from "./Button";
 import BodyText from "./text/BodyText.jsx";
 import GalleryOverlay from "./GalleryOverlay.jsx";
+import HoverImage from "./motion/HoverImage";
 
 const Gallery = ({ items }) => {
   const [current, setCurrent] = useState(0);
@@ -16,30 +18,33 @@ const Gallery = ({ items }) => {
 
   return (
     <>
-      {overlay && (
-        <GalleryOverlay
-          item={item}
-          prev={prev}
-          next={next}
-          onClose={hideOverlay}
-        />
-      )}
+      <AnimatePresence>
+        {overlay && (
+          <GalleryOverlay
+            item={item}
+            qty={items.length}
+            current={current}
+            prev={prev}
+            next={next}
+            hideOverlay={hideOverlay}
+          />
+        )}
+      </AnimatePresence>
 
       <div className="flex flex-col gap-4">
         <div className="w-full">
-          <img
-            onClick={showOverlay}
-            src={item.image}
-            alt={item.title}
-            className="
+          <HoverImage>
+            <img
+              onClick={showOverlay}
+              src={item.image}
+              alt={item.title}
+              className="
               block 
               w-full h-auto
               cursor-pointer
-              transition-opacity
-              duration-200
-              hover:opacity-90
             "
-          />
+            />
+          </HoverImage>
         </div>
 
         {item.caption && (

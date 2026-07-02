@@ -1,7 +1,10 @@
+import SectionReveal from "./motion/SectionReveal";
+
 const Section = ({ children }) => {
   return (
-    <section
-      className="
+    <SectionReveal>
+      <section
+        className="
         flex
         flex-col
         md:flex-row
@@ -12,9 +15,10 @@ const Section = ({ children }) => {
         py-10
         border-t border-(--color-border)
       "
-    >
-      {children}
-    </section>
+      >
+        {children}
+      </section>
+    </SectionReveal>
   );
 };
 

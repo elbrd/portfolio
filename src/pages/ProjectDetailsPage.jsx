@@ -146,133 +146,143 @@ const ProjectDetailsPage = () => {
       </Section>
 
       {/* ARBETSSÄTT */}
-      <Section>
-        <div className="flex flex-col flex-1">
-          <Label
-            as="h2"
-            text={process.title}
-            color="text-(--color-text-tertiary)"
-            uppercase
-          />
-        </div>
+      {process && (
+        <Section>
+          <div className="flex flex-col flex-1">
+            <Label
+              as="h2"
+              text={process.title}
+              color="text-(--color-text-tertiary)"
+              uppercase
+            />
+          </div>
 
-        <article className="flex flex-col flex-2 gap-4">
-          {/* Intro */}
-          {process.paragraphs && (
-            <div className="flex flex-col gap-2">
-              {process.paragraphs.map((paragraph) => (
-                <BodyText
-                  key={paragraph}
-                  text={paragraph}
-                  color="text-(--color-text-secondary)"
-                />
-              ))}
-            </div>
-          )}
+          <article className="flex flex-col flex-2 gap-4">
+            {/* Intro */}
+            {process.paragraphs && (
+              <div className="flex flex-col gap-2">
+                {process.paragraphs.map((paragraph) => (
+                  <BodyText
+                    key={paragraph}
+                    text={paragraph}
+                    color="text-(--color-text-secondary)"
+                  />
+                ))}
+              </div>
+            )}
 
-          {/* Sections */}
-          {process.sections && (
-            <div className="flex flex-col gap-4">
-              {process.sections.map((section) => (
-                <div key={section.title} className="flex flex-col">
-                  {/* Section Title */}
-                  <ContentTitle text={section.title} />
+            {/* Sections */}
+            {process.sections && (
+              <div className="flex flex-col gap-4">
+                {process.sections.map((section) => (
+                  <div key={section.title} className="flex flex-col">
+                    {/* Section Title */}
+                    <ContentTitle text={section.title} />
 
-                  {/* Section Description */}
-                  <div className="flex flex-col gap-2">
-                    {section.items.map((item) => (
-                      <BodyText
-                        key={item}
-                        text={item}
-                        color="text-(--color-text-tertiary)"
-                      />
-                    ))}
+                    {/* Section Description */}
+                    <div className="flex flex-col gap-2">
+                      {section.items.map((item) => (
+                        <BodyText
+                          key={item}
+                          text={`• ${item}`}
+                          color="text-(--color-text-tertiary)"
+                        />
+                      ))}
+                    </div>
                   </div>
-                </div>
-              ))}
-            </div>
-          )}
-        </article>
-      </Section>
+                ))}
+              </div>
+            )}
+          </article>
+        </Section>
+      )}
 
       {/* KOMPETENSER */}
-      <Section>
-        <div className="flex flex-col flex-1">
-          <Label
-            as="h2"
-            text={skills.title}
-            color="text-(--color-text-tertiary)"
-            uppercase
-          />
-        </div>
+      {skills && (
+        <Section>
+          <div className="flex flex-col flex-1">
+            <Label
+              as="h2"
+              text={skills.title}
+              color="text-(--color-text-tertiary)"
+              uppercase
+            />
+          </div>
 
-        <article className="flex-2">
-          <BodyText
-            text={skills.items.join(" • ")}
-            color="text-(--color-text-secondary)"
-          />
-        </article>
-      </Section>
+          <article className="flex-2">
+            <BodyText
+              text={skills.items.join(" • ")}
+              color="text-(--color-text-secondary)"
+            />
+          </article>
+        </Section>
+      )}
 
       {/* RESULTAT */}
-      <Section>
-        <div className="flex flex-col flex-1">
-          <Label
-            as="h2"
-            text={result.title}
-            color="text-(--color-text-tertiary)"
-            uppercase
-          />
-        </div>
-
-        <article className="flex flex-col flex-2 gap-2">
-          {result.paragraphs.map((paragraph) => (
-            <BodyText
-              key={paragraph}
-              text={paragraph}
-              color="text-(--color-text-secondary)"
+      {result && (
+        <Section>
+          <div className="flex flex-col flex-1">
+            <Label
+              as="h2"
+              text={result.title}
+              color="text-(--color-text-tertiary)"
+              uppercase
             />
-          ))}
-        </article>
-      </Section>
+          </div>
+
+          <article className="flex flex-col flex-2 gap-2">
+            {result.paragraphs.map((paragraph) => (
+              <BodyText
+                key={paragraph}
+                text={paragraph}
+                color="text-(--color-text-secondary)"
+              />
+            ))}
+          </article>
+        </Section>
+      )}
 
       {/* REFLEKTION */}
-      <Section>
-        <div className="flex flex-col flex-1">
-          <Label
-            as="h2"
-            text={reflection.title}
-            color="text-(--color-text-tertiary)"
-            uppercase
-          />
-        </div>
-
-        <article className="flex flex-col flex-2 gap-2">
-          {reflection.paragraphs.map((paragraph) => (
-            <BodyText
-              key={paragraph}
-              text={paragraph}
-              color="text-(--color-text-secondary)"
+      {reflection && (
+        <Section>
+          <div className="flex flex-col flex-1">
+            <Label
+              as="h2"
+              text={reflection.title}
+              color="text-(--color-text-tertiary)"
+              uppercase
             />
-          ))}
-        </article>
-      </Section>
+          </div>
+
+          <article className="flex flex-col flex-2 gap-2">
+            {reflection.paragraphs.map((paragraph) => (
+              <BodyText
+                key={paragraph}
+                text={paragraph}
+                color="text-(--color-text-secondary)"
+              />
+            ))}
+          </article>
+        </Section>
+      )}
 
       {/* GALLERI */}
-      <Section>
-        <div className="flex flex-1">
-          <Label
-            as="h2"
-            text={gallery.title}
-            color="text-(--color-text-tertiary)"
-            uppercase
-          />
-        </div>
+      {gallery && (
+        <Section>
+          <div className="flex flex-1">
+            <Label
+              as="h2"
+              text={gallery.title}
+              color="text-(--color-text-tertiary)"
+              uppercase
+            />
+          </div>
 
-        <article className="flex-2">
-          <Gallery items={gallery.items} />
-        </article>
-      </Section>
+          <article className="flex-2">
+            <Gallery items={gallery.items} />
+          </article>
+        </Section>
+      )}
     </div>
   );
 };

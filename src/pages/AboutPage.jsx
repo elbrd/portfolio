@@ -122,13 +122,13 @@ const AboutPage = () => {
             {links.map((link) => (
               <li
                 key={link.site}
-                className="flex flex-row gap-8 items-baseline"
+                className="grid grid-cols-[100px_1fr] items-baseline"
               >
                 <h3 className="text-xs text-(--color-text-secondary) tracking-wider uppercase">
                   {link.site}
                 </h3>
                 <a href={link.url} target="_blank" rel="noopener noreferrer">
-                  <Button text={link.site} />
+                  <Button text={link.linktext} />
                 </a>
               </li>
             ))}

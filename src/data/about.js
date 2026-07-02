@@ -84,14 +84,17 @@ const about = {
         {
           site: "Email",
           url: "mailto:elias.bared@gmail.com",
+          linktext: "elias.bared@gmail.com",
         },
         {
           site: "LinkedIn",
           url: "https://www.linkedin.com/in/elias-bared-0a393b21a/",
+          linktext: "Visa profil",
         },
         {
           site: "Github",
           url: "https://github.com/elbrd",
+          linktext: "Visa profil",
         },
       ],
     },
