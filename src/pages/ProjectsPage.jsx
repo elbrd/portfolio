@@ -6,7 +6,6 @@ import Section from "../components/Section.jsx";
 import Label from "../components/text/Label.jsx";
 import BodyText from "../components/text/BodyText.jsx";
 import ContentTitle from "../components/text/ContentTitle.jsx";
-import SubLabel from "../components/text/SubLabel.jsx";
 
 const ProjectsPage = () => {
   const { pageTitle, projects } = projectsData;
@@ -18,16 +17,8 @@ const ProjectsPage = () => {
       {projects.map((project) => (
         <Section key={project.title}>
           <div className="flex flex-col gap-2 flex-1">
-            <Label
-              text={project.overview.items[0].value}
-              color="text-(--color-text-tertiary)"
-              uppercase
-            />
-            <Label
-              text={project.overview.items[1].value}
-              color="text-(--color-text-tertiary)"
-              uppercase
-            />
+            <Label text={project.overview.items[0].value} />
+            <Label text={project.overview.items[1].value} />
           </div>
 
           <div className="flex flex-col gap-8 flex-2">
@@ -39,7 +30,7 @@ const ProjectsPage = () => {
                   <BodyText
                     key={paragraph}
                     text={paragraph}
-                    color="text-(--color-text-secondary)"
+                    color="text-(--color-text-tertiary)"
                   />
                 ))}
               </div>

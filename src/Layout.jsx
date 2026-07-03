@@ -6,10 +6,9 @@ const Layout = () => {
   return (
     <div
       className="
-      flex flex-col 
-      min-h-screen 
-      bg-(--color-bg) 
-      text-(--color-text-primary)
+        flex flex-col 
+        min-h-screen 
+        bg-(--color-bg) 
       "
     >
       <Navigation />

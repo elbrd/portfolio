@@ -20,17 +20,16 @@ const AboutPage = () => {
       {/* BAKGRUND */}
       <Section>
         <div className="flex-1">
-          <Label
-            as="h2"
-            text={about.sections[0].title}
-            color="text-(--color-text-tertiary)"
-            uppercase
-          />
+          <Label as="h2" text={about.sections[0].title} />
         </div>
 
         <div className="flex flex-col gap-4 flex-2">
           {paragraphs.map((paragraph, index) => (
-            <BodyText key={index} text={paragraph} />
+            <BodyText
+              key={index}
+              text={paragraph}
+              color="text-(--color-text-secondary)"
+            />
           ))}
         </div>
       </Section>
@@ -38,12 +37,7 @@ const AboutPage = () => {
       {/* ERFARENHET */}
       <Section>
         <div className="flex-1">
-          <Label
-            as="h2"
-            text={about.sections[1].title}
-            color="text-(--color-text-tertiary)"
-            uppercase
-          />
+          <Label as="h2" text={about.sections[1].title} />
         </div>
 
         <div className="flex flex-col gap-8 flex-2">
@@ -53,13 +47,13 @@ const AboutPage = () => {
               className="flex flex-col gap-2"
             >
               <div className="flex flex-col md:flex-row gap-2 items-baseline">
-                <ContentTitle text={experience.role} />
+                <ContentTitle text={experience.role} weight="font-normal" />
 
-                <span className="text-base text-(--color-text-secondary) font-light">
+                <span className="text-base text-(--color-text-primary) font-light">
                   - {experience.company}
                 </span>
 
-                <span className="text-xs text-(--color-text-tertiary) ml-0 md:ml-auto">
+                <span className="text-xs text-(--color-text-tertiary) font-light ml-0 md:ml-auto">
                   {experience.period}
                 </span>
               </div>
@@ -79,12 +73,7 @@ const AboutPage = () => {
       {/* KOMPETENSER */}
       <Section>
         <div className="flex-1">
-          <Label
-            as="h2"
-            text={about.sections[2].title}
-            color="text-(--color-text-tertiary)"
-            uppercase
-          />
+          <Label as="h2" text={about.sections[2].title} />
         </div>
 
         <div className="flex flex-col gap-8 flex-2">
@@ -104,12 +93,7 @@ const AboutPage = () => {
       {/* CONTACT */}
       <Section>
         <div className="flex-1">
-          <Label
-            as="h2"
-            text={about.sections[3].title}
-            color="text-(--color-text-tertiary)"
-            uppercase
-          />
+          <Label as="h2" text={about.sections[3].title} />
         </div>
 
         <div className="flex flex-col gap-8 flex-2">

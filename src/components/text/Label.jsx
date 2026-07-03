@@ -1,13 +1,13 @@
 // Övergripande sektioner
-const Label = ({ as: Component = "span", text, color, uppercase }) => {
+const Label = ({ as: Component = "span", text, color }) => {
   return (
     <Component
       className={`
-        text-base
+        text-sm
         font-normal
         tracking-wider
-        ${color ? `${color}` : ""}
-        ${uppercase ? "uppercase" : ""}
+        uppercase
+        text-(--color-text-tertiary)     
       `}
     >
       {text}

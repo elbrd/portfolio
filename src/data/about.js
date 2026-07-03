@@ -89,12 +89,12 @@ const about = {
         {
           site: "LinkedIn",
           url: "https://www.linkedin.com/in/elias-bared-0a393b21a/",
-          linktext: "Visa profil",
+          linktext: "linkedin.com/in/elias-bared",
         },
         {
           site: "Github",
           url: "https://github.com/elbrd",
-          linktext: "Visa profil",
+          linktext: "github.com/elbrd",
         },
       ],
     },

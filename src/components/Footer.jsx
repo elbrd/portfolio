@@ -13,11 +13,27 @@ const Footer = () => {
         flex items-center justify-between
       "
       >
-        <Label text="Elias Bared" color="text-(--color-text-tertiary)" />
-        <Label
-          text={new Date().getFullYear()}
-          color="text-(--color-text-tertiary)"
-        />
+        <span
+          className="
+            text-sm
+            font-normal
+            tracking-wider
+            text-(--color-text-tertiary)
+          "
+        >
+          Elias Bared
+        </span>
+
+        <span
+          className="
+            text-sm
+            font-normal
+            tracking-wider
+            text-(--color-text-tertiary)
+          "
+        >
+          {new Date().getFullYear()}
+        </span>
       </div>
     </footer>
   );

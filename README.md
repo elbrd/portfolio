@@ -1,16 +1,31 @@
-# React + Vite
+# Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+En portfolio byggd med React, Vite och Tailwind CSS. Projektet är utvecklat med fokus på en enkel och lättunderhållen arkitektur där innehåll, presentation och komponentlogik hålls åtskilda.
 
-Currently, two official plugins are available:
+Projektdata lagras i generella JavaScript-strukturer som används för att dynamiskt rendera projektsidor, vilket gör det enkelt att lägga till eller vidareutveckla innehåll utan att ändra sidornas struktur.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Teknik
 
-## React Compiler
+- React
+- Vite
+- Tailwind CSS
+- React Router
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Projektstruktur
 
-## Expanding the ESLint configuration
+```
+src/
+├── assets/
+├── components/
+├── data/
+├── pages/
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```
+
+## Arkitektur
+
+- Komponentbaserad design
+- Återanvändbara UI-komponenter
+- Dynamisk rendering från projektdata
+- Separation mellan innehåll och presentation
+- Responsiv layout med Tailwind CSS

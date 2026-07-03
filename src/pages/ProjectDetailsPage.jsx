@@ -40,12 +40,7 @@ const ProjectDetailsPage = () => {
       {/* ÖVERSIKT */}
       <Section>
         <div className="flex flex-col flex-1">
-          <Label
-            as="h2"
-            text={overview.title}
-            color="text-(--color-text-tertiary)"
-            uppercase
-          />
+          <Label as="h2" text={overview.title} />
         </div>
 
         <div className="flex flex-col flex-2">
@@ -73,12 +68,7 @@ const ProjectDetailsPage = () => {
       {/* PROJEKTBESKRIVNING */}
       <Section>
         <div className="flex flex-col flex-1">
-          <Label
-            as="h2"
-            text={projectdesc.title}
-            color="text-(--color-text-tertiary)"
-            uppercase
-          />
+          <Label as="h2" text={projectdesc.title} />
         </div>
 
         <div className="flex flex-col flex-2 gap-10">
@@ -149,12 +139,7 @@ const ProjectDetailsPage = () => {
       {process && (
         <Section>
           <div className="flex flex-col flex-1">
-            <Label
-              as="h2"
-              text={process.title}
-              color="text-(--color-text-tertiary)"
-              uppercase
-            />
+            <Label as="h2" text={process.title} />
           </div>
 
           <article className="flex flex-col flex-2 gap-4">
@@ -201,12 +186,7 @@ const ProjectDetailsPage = () => {
       {skills && (
         <Section>
           <div className="flex flex-col flex-1">
-            <Label
-              as="h2"
-              text={skills.title}
-              color="text-(--color-text-tertiary)"
-              uppercase
-            />
+            <Label as="h2" text={skills.title} />
           </div>
 
           <article className="flex-2">
@@ -222,12 +202,7 @@ const ProjectDetailsPage = () => {
       {result && (
         <Section>
           <div className="flex flex-col flex-1">
-            <Label
-              as="h2"
-              text={result.title}
-              color="text-(--color-text-tertiary)"
-              uppercase
-            />
+            <Label as="h2" text={result.title} />
           </div>
 
           <article className="flex flex-col flex-2 gap-2">
@@ -246,12 +221,7 @@ const ProjectDetailsPage = () => {
       {reflection && (
         <Section>
           <div className="flex flex-col flex-1">
-            <Label
-              as="h2"
-              text={reflection.title}
-              color="text-(--color-text-tertiary)"
-              uppercase
-            />
+            <Label as="h2" text={reflection.title} />
           </div>
 
           <article className="flex flex-col flex-2 gap-2">
@@ -270,12 +240,7 @@ const ProjectDetailsPage = () => {
       {gallery && (
         <Section>
           <div className="flex flex-1">
-            <Label
-              as="h2"
-              text={gallery.title}
-              color="text-(--color-text-tertiary)"
-              uppercase
-            />
+            <Label as="h2" text={gallery.title} />
           </div>
 
           <article className="flex-2">
