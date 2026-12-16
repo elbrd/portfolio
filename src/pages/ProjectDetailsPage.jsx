@@ -10,6 +10,7 @@ import SubLabel from "../components/text/SubLabel.jsx";
 import ContentTitle from "../components/text/ContentTitle.jsx";
 import SubTitle from "../components/text/SubTitle.jsx";
 import Gallery from "../components/Gallery.jsx";
+import { p } from "motion/react-client";
 
 const ProjectDetailsPage = () => {
   const { slug } = useParams();
@@ -213,6 +214,17 @@ const ProjectDetailsPage = () => {
                 color="text-(--color-text-secondary)"
               />
             ))}
+
+            {result.demo && (
+              <span className="grid grid-cols-[100px_1fr] items-baseline mt-4">
+                <h3 className="text-xs text-(--color-text-secondary) tracking-wider uppercase">
+                  Demo
+                </h3>
+                <a href={result.demo} target="_blank" rel="noopener noreferrer">
+                  <Button text={result.demo} />
+                </a>
+              </span>
+            )}
           </article>
         </Section>
       )}
