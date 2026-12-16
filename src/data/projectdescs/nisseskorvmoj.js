@@ -171,7 +171,18 @@ export const nisseskorvmoj = {
       "Personalen kan hantera inkommande ordrar, uppdatera orderstatus och administrera menyprodukter. Applikationen använder en gemensam TypeScript-struktur för att dela typer och valideringsscheman mellan frontend och backend.",
     ],
 
-    demo: "https://nisses-korvmoj.vercel.app/",
+    links: [
+      {
+        site: "Demo",
+        url: "https://nisses-korvmoj.vercel.app/",
+        linktext: "nisses-korvmoj.vercel.app",
+      },
+      {
+        site: "Github",
+        url: "https://github.com/aelreialex/groupexam-fullstack",
+        linktext: "github.com/aelreialex/groupexam-fullstack",
+      },
+    ],
   },
 
   reflection: {

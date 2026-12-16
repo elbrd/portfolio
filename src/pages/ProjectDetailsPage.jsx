@@ -215,15 +215,26 @@ const ProjectDetailsPage = () => {
               />
             ))}
 
-            {result.demo && (
-              <span className="grid grid-cols-[100px_1fr] items-baseline mt-4">
-                <h3 className="text-xs text-(--color-text-secondary) tracking-wider uppercase">
-                  Demo
-                </h3>
-                <a href={result.demo} target="_blank" rel="noopener noreferrer">
-                  <Button text={result.demo} />
-                </a>
-              </span>
+            {result.links && (
+              <ul className="flex flex-col gap-2 mt-4">
+                {result.links.map((link) => (
+                  <li
+                    key={link.site}
+                    className="grid grid-cols-[100px_1fr] items-baseline"
+                  >
+                    <h3 className="text-xs text-(--color-text-secondary) tracking-wider uppercase">
+                      {link.site}
+                    </h3>
+                    <a
+                      href={link.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <Button text={link.linktext} />
+                    </a>
+                  </li>
+                ))}
+              </ul>
             )}
           </article>
         </Section>
